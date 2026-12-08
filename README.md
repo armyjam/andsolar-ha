@@ -16,8 +16,7 @@ in Home Assistant, and lets you switch them on and off. It talks to the AndSolar
 
 - Home Assistant 2025.2 or newer
 - [HACS](https://hacs.xyz) installed in Home Assistant (recommended install method)
-- An **AndSolar OpenAPI** username and password, as provided by AndSolar. This is the API
-  account, not necessarily the one you use in the AndSolar app or web portal.
+- Your **AndCloud** username and password (the same account you use in the AndCloud app or web portal)
 
 ## Install with HACS (recommended)
 
@@ -32,7 +31,7 @@ This integration is not in the default HACS store, so you add it once as a custo
 4. Find **AndSolar** in HACS and click **Download**.
 5. **Restart Home Assistant** (Settings → System → Restart).
 6. Go to **Settings → Devices & services → Add integration**, search for **AndSolar** and
-   enter your OpenAPI username and password.
+   enter your AndCloud username and password.
 
 The server URL defaults to production (`https://ap.andsolartech.com`). Use
 `https://monitor.andsolartech.com` only if AndSolar gave you a test account.
@@ -316,8 +315,8 @@ official AndSolar tools, not only in Home Assistant.
 ## Troubleshooting
 
 **"Invalid username or password" when adding the integration.** The message is shown for any
-login that the server does not accept, not only a wrong password. Check that you are using the
-OpenAPI account and that no extra space was added to the fields. To see the server's actual
+login that the server does not accept, not only a wrong password. Check that you are using your
+AndCloud username and password and that no extra space was added to the fields. To see the server's actual
 answer, enable debug logging (below) and try again.
 
 **Debug logging.** Add this to `configuration.yaml`, restart, and look in
@@ -358,7 +357,7 @@ and reload the AndSolar integration.
   equipment.
 - **Not affiliated.** This is not an official AndSolar product. It was built against the AndSolar
   OpenAPI and may stop working if AndSolar changes or withdraws that API.
-- **Your account, your responsibility.** Use only an OpenAPI account you are entitled to use, and
+- **Your account, your responsibility.** Use only an AndCloud account you are entitled to use, and
   make sure your use complies with the terms that came with it (for example limits on automated
   requests). Keep the polling interval reasonable.
 - **Trademarks and images.** Product names, trademarks and logos belong to their respective
@@ -367,7 +366,7 @@ and reload the AndSolar integration.
 
 ## Privacy
 
-Your OpenAPI username and password are stored in your Home Assistant configuration (the
+Your AndCloud username and password are stored in your Home Assistant configuration (the
 integration's config entry) on your own system. They are sent only to the server URL you
 configure (production by default). The integration has no telemetry and sends nothing to the
 author. Do not share Home Assistant backups, diagnostics or logs without checking them first.

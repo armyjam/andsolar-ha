@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Connect to AndSolar",
-        "description": "Enter the OpenAPI account you received from AndSolar.",
+        "description": "Enter your AndCloud username and password.",
         "data": {
           "username": "Username",
           "password": "Password",
